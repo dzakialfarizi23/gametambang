@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Game Edukasi: Tambang 101</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="game-container">
+      <h1>Kuis Tambang 101 ⛏️</h1>
+      <p class="subtitle">Uji Pengetahuan Dasar Pertambangan Kamu!</p>
+
+      <div id="quiz-area">
+        <div class="question" id="question">Pertanyaan akan muncul di sini</div>
+        <div class="btn-grid" id="answer-buttons"></div>
+        <div class="controls">
+          <button class="next-btn" id="next-btn">Selanjutnya</button>
+        </div>
+      </div>
+
+      <div id="result-area" style="display: none">
+        <h2>Kuis Selesai! 🚜</h2>
+        <div class="score-box" id="final-score">Skor Kamu: 0 / 0</div>
+        <p id="feedback-msg"></p>
+        <button class="btn" id="restart-btn" style="margin-top: 20px">Main Lagi</button>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
